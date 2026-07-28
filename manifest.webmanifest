@@ -1,0 +1,14 @@
+{
+  "name": "Groundwork Grappling Academy",
+  "short_name": "Groundwork",
+  "description": "An adaptive iPhone-first BJJ and wrestling learning academy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#071a3d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
